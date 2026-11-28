@@ -12,11 +12,11 @@ body{overflow-x:clip}.hero-copy [dir=ltr]{white-space:nowrap}
 @media(max-width:760px){.header{gap:12px}.brand{gap:8px}.nav-download{gap:6px;white-space:nowrap}}
 @media(max-width:370px){.header .word{font-size:17px}.header .brand img{width:33px;height:33px}.header .nav-download{font-size:11px}.header .nav-download svg{width:15px;height:15px}}
 
-.store-badge{display:inline-flex;align-items:center;justify-content:center;width:260px;height:82px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 24px #0f172a24;transition:transform .2s,box-shadow .2s}
+.store-badge{display:inline-flex;align-items:center;justify-content:center;width:260px;height:auto;aspect-ratio:667 / 207;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 24px #0f172a24;transition:transform .2s,box-shadow .2s}
 .store-badge:hover{transform:translateY(-2px);box-shadow:0 12px 28px #0f172a30}
-.store-badge img{width:100%;height:100%;object-fit:cover;display:block}
+.store-badge img{width:100%;height:auto;aspect-ratio:667 / 207;object-fit:contain;display:block}
 .download-stage .store-badge{border:1px solid #ffffff35}
-@media(max-width:760px){.store-badge{width:220px;height:69px}.download-stage .store-badge{margin-inline:auto}}
+@media(max-width:760px){.store-badge{width:220px;height:auto}.download-stage .store-badge{margin-inline:auto}}
 
 /* Maintain brand surfaces while keeping key text readable. */
 .download{color:var(--navy)}h1 em{color:#cd5b00}.file-note{color:#66707a}.tiny-caption{color:#6e7277}.store-soon small{color:#626b77}.footer small,.footer-links{color:#626974}:root{--muted:#646d78}
