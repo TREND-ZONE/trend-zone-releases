@@ -12,7 +12,7 @@ document.querySelectorAll('.store-soon').forEach((badge)=>{
  link.target='_blank';
  link.rel='noopener';
  link.setAttribute('aria-label','فتح Trend Zone على Google Play');
- link.innerHTML='<img src="google-play-badge.png" alt="احصل عليه من Google Play" width="260" height="82">';
+ link.innerHTML='<img src="google-play-badge.svg" alt="احصل عليه من Google Play" width="260" height="82">';
  badge.replaceWith(link);
 });
 
