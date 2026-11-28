@@ -7,12 +7,12 @@ let toastTimer;
 const googlePlayUrl='https://play.google.com/store/apps/details?id=com.trendzone.app';
 document.querySelectorAll('.store-soon').forEach((badge)=>{
  const link=document.createElement('a');
- link.className='store-soon store-link';
+ link.className='store-badge store-link';
  link.href=googlePlayUrl;
  link.target='_blank';
  link.rel='noopener';
- link.setAttribute('aria-label','متوفر الآن على Google Play');
- link.innerHTML='<svg viewBox="0 0 24 28" aria-hidden="true"><path fill="#34a853" d="M2 1.8 14.8 14 2 26.2c-.5-.4-.8-1-.8-1.8V3.6c0-.8.3-1.4.8-1.8Z"/><path fill="#4285f4" d="m2 1.8 12.8 12.1 3.8-3.7L4.8 1.3C3.8.6 2.8 1 2 1.8Z"/><path fill="#fbbc04" d="m2 26.2 12.8-12.1 3.8 3.7-13.8 7.1c-1 .7-2 .1-2.8-.7Z"/><path fill="#ea4335" d="m14.8 14 3.8-3.8 3.2 1.8c1.1.6 1.1 1.8 0 2.4l-3.2 1.8-3.8-2.2Z"/></svg><span><small>متوفر الآن على</small><strong>Google Play</strong></span>';
+ link.setAttribute('aria-label','فتح Trend Zone على Google Play');
+ link.innerHTML='<img src="google-play-badge.png" alt="احصل عليه من Google Play" width="260" height="82">';
  badge.replaceWith(link);
 });
 
